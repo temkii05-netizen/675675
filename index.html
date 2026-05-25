@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SORENNY — Модный бутик</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ══ НАВИГАЦИЯ ══ -->
+<header class="navbar">
+  <div class="navbar__inner">
+    <a class="navbar__logo" href="#" onclick="showPage('home')">SORENNY</a>
+    <nav>
+      <ul class="navbar__links">
+        <li><a href="#" onclick="showPage('home')" id="nav-home" class="active">Главная</a></li>
+        <li><a href="#" onclick="showPage('catalog')" id="nav-catalog">Каталог</a></li>
+        <li><a href="#" onclick="showPage('gallery')" id="nav-gallery">Галерея</a></li>
+        <li><a href="#" onclick="showPage('contacts')" id="nav-contacts">Контакты</a></li>
+      </ul>
+    </nav>
+    <button class="navbar__cart" onclick="openCart()" title="Корзина">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 0 1-8 0"/>
+      </svg>
+      <span class="cart-badge" id="cart-badge">0</span>
+    </button>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════
+     СТРАНИЦА 1 — ГЛАВНАЯ
+══════════════════════════════════════ -->
+<main id="page-home" class="page active">
+
+  <!-- Герой -->
+  <section class="hero">
+    <img class="hero__img" src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1400&q=80" alt="Sorenny Boutique">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1>СТИЛЬ НА КАЖДЫЙ ДЕНЬ</h1>
+      <p>Уверенность, женственность и утончённость. Откройте искусство современной роскоши в Sorenny.</p>
+      <a class="btn btn-primary" href="#" onclick="showPage('catalog')">Смотреть коллекцию</a>
+    </div>
+  </section>
+
+  <!-- Бренд-стейтмент -->
+  <section class="section">
+    <div class="section__inner--narrow fade-up">
+      <h2 class="section-title">Роскошь без пафоса.</h2>
+      <p class="section-subtitle">
+        Мы верим, что настоящий стиль — это выражение индивидуальности. Sorenny объединяет тактильные ткани,
+        насыщенные тёплые тона и безупречный крой, создавая гардероб, который одновременно роскошен и доступен.
+      </p>
+    </div>
+  </section>
+
+  <!-- Новинки -->
+  <section class="section section--muted">
+    <div class="section__inner">
+      <div class="arrivals-header">
+        <h2>Новинки</h2>
+        <a href="#" onclick="showPage('catalog')">Смотреть все →</a>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="file:///C:/Users/ilyux/OneDrive/Рабочий%20стол/png/photo_2026-05-25_22-18-02.jpg" alt="Платье">
+            <div class="product-card__overlay">
+              <button class="btn btn-ghost" onclick="showPage('catalog')">В каталог</button>
+            </div>
+          </div>
+          <div class="product-card__name">Бордовое шёлковое платье</div>
+          <div class="product-card__price">24 500 ₽</div>
+        </div>
+        <div class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80" alt="Свитер">
+            <div class="product-card__overlay">
+              <button class="btn btn-ghost" onclick="showPage('catalog')">В каталог</button>
+            </div>
+          </div>
+          <div class="product-card__name">Кашемировый свитер Premium</div>
+          <div class="product-card__price">18 900 ₽</div>
+        </div>
+        <div class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4b84b4?w=600&q=80" alt="Блейзер">
+            <div class="product-card__overlay">
+              <button class="btn btn-ghost" onclick="showPage('catalog')">В каталог</button>
+            </div>
+          </div>
+          <div class="product-card__name">Приталенный тёмный блейзер</div>
+          <div class="product-card__price">32 000 ₽</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О бутике -->
+  <section class="section section--dark">
+    <div class="section__inner">
+      <div class="about-grid">
+        <img src="https://snappable.media/image/photo-2026-05-25-22-18-02.htVM" alt="Интерьер бутика">
+        <div class="about-text">
+          <h2>О бутике</h2>
+          <p>
+            Войдите в наш мир стиля. Sorenny создан как тёплая и элегантная гостиная,
+            где каждая вещь подобрана с заботой и вниманием к деталям.
+          </p>
+          <ul class="about-list">
+            <li>Индивидуальный подбор образа</li>
+            <li>Коллекции из натуральных тканей</li>
+            <li>Доставка по всей России</li>
+            <li>Возврат в течение 14 дней</li>
+          </ul>
+          <a class="btn btn-outline" href="#" onclick="showPage('contacts')" style="margin-top:1.5rem;display:inline-block">Связаться с нами</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════════════════════════════════
+     СТРАНИЦА 2 — КАТАЛОГ
+══════════════════════════════════════ -->
+<main id="page-catalog" class="page">
+
+  <div class="catalog-layout">
+    <!-- Боковой фильтр -->
+    <aside class="catalog-aside">
+      <div class="filter-group">
+        <div class="filter-title">Категории</div>
+        <ul class="filter-list">
+          <li><button class="active" onclick="filterCatalog('Все',this)">Все</button></li>
+          <li><button onclick="filterCatalog('Платья',this)">Платья</button></li>
+          <li><button onclick="filterCatalog('Трикотаж',this)">Трикотаж</button></li>
+          <li><button onclick="filterCatalog('Верхняя одежда',this)">Верхняя одежда</button></li>
+          <li><button onclick="filterCatalog('Брюки',this)">Брюки</button></li>
+          <li><button onclick="filterCatalog('Топы',this)">Топы</button></li>
+        </ul>
+      </div>
+      <div class="filter-group">
+        <div class="filter-title">Размеры</div>
+        <div class="sizes-filter">
+          <button class="size-btn" onclick="this.classList.toggle('active')">XS</button>
+          <button class="size-btn" onclick="this.classList.toggle('active')">S</button>
+          <button class="size-btn" onclick="this.classList.toggle('active')">M</button>
+          <button class="size-btn" onclick="this.classList.toggle('active')">L</button>
+          <button class="size-btn" onclick="this.classList.toggle('active')">XL</button>
+          <button class="size-btn" onclick="this.classList.toggle('active')">XXL</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Сетка товаров -->
+    <div class="catalog-main">
+      <h1 class="catalog-title">Коллекция</h1>
+      <div class="products-grid" id="catalog-grid">
+
+        <div class="product-card" data-category="Платья">
+          <div class="product-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80" alt="Платье">
+            <div class="product-card__overlay">
+              <button class="btn btn-ghost" onclick="openModal({id:1,name:'Бордовое шёлковое платье',category:'Платья',price:'24 500 ₽',priceNum:24500,img:'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80',desc:'Элегантное платье из натурального шёлка. Идеально для вечерних выходов и особых случаев.'})">Подробнее</button>
+            </div>
+          </div>
+          <div class="product-card__name">Бордовое шёлковое платье</div>
+          <div class="product-card__price">24 500 ₽</div>
+          <div class="product-card__sizes">
+            <button class="size-btn" onclick="selectCardSize(this,1,'XS')">XS</button>
+            <button class="size-btn" onclick="selectCardSize(this,1,'S')">S</button>
+            <button class="size-btn" onclick="selectCardSize(this,1,'M')">M</button>
+            <button class="size-btn" onclick="selectCardSize(this,1,'L')">L</button>
+            <button class="size-btn" onclick="selectCardSize(this,1,'XL')">XL</button>
+            <button class="size-btn" onclick="selectCardSize(this,1,'XXL')">XXL</button>
+          </div>
+          <button class="add-to-cart-btn" id="add-btn-1"
+            onclick="addToCart({id:1,name:'Бордовое шёлковое платье',price:'24 500 ₽',priceNum:24500,img:'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80'},this.dataset.size)">
+          </button>
+        </div>
+
+        <div class="product-card" data-category="Трикотаж">
+          <div class="product-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80" alt="Свитер">
+            <div class="product-card__overlay">
+              <button class="btn btn-ghost" onclick="openModal({id:2,name:'Кашемировый свитер Premium',category:'Трикотаж',price:'18 900 ₽',priceNum:18900,img:'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80',desc:'Мягкий кашемировый свитер высшего качества. Согревает и подчёркивает силуэт.'})">Подробнее</button>
+            </div>
+          </div>
+          <div class="product-card__name">Кашемировый свитер Premium</div>
+          <div class="product-card__price">18 900 ₽</div>
+          <div class="product-card__sizes">
+            <button class="size-btn" onclick="selectCardSize(this,2,'XS')">XS</button>
+            <button class="size-btn" onclick="selectCardSize(this,2,'S')">S</button>
+            <button class="size-btn" onclick="selectCardSize(this,2,'M')">M</button>
+            <button class="size-btn" onclick="selectCardSize(this,2,'L')">L</button>
+            <button class="size-btn" onclick="selectCardSize(this,2,'XL')">XL</button>
+            <button class="size-btn" onclick="selectCardSize(this,2,'XXL')">XXL</button>
+          </div>
+          <button class="add-to-cart-btn" id="add-btn-2"
+            onclick="addToCart({id:2,name:'Кашемировый свитер Premium',price:'18 900 ₽',priceNum:18900,img:'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80'},this.dataset.size)">
+          </button>
+        </div>
+
+        <div class="product-card" data-category="Верхняя одежда">
+          <div class="product-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4b84b4?w=600&q=80" alt="Блейзер">
+            <div class="product-card__overlay">
+              <button class="btn btn-ghost" onclick="openModal({id:3,name:'Приталенный тёмный блейзер',category:'Верхняя одежда',price:'32 000 ₽',priceNum:32000,img:'https://images.unsplash.com/photo-1594938298603-c8148c4b84b4?w=600&q=80',desc:'Строгий приталенный блейзер из шерстяной ткани. Универсальная вещь для офиса и города.'})">Подробнее</button>
+            </div>
+          </div>
+          <div class="product-card__name">Приталенный тёмный блейзер</div>
+          <div class="product-card__price">32 000 ₽</div>
+          <div class="product-card__sizes">
+            <button class="size-btn" onclick="selectCardSize(this,3,'XS')">XS</button>
+            <button class="size-btn" onclick="selectCardSize(this,3,'S')">S</button>
+            <button class="size-btn" onclick="selectCardSize(this,3,'M')">M</button>
+            <button class="size-btn" onclick="selectCardSize(this,3,'L')">L</button>
+            <button class="size-btn" onclick="selectCardSize(this,3,'XL')">XL</button>
+            <button class="size-btn" onclick="selectCardSize(this,3,'XXL')">XXL</button>
+          </div>
+          <button class="add-to-cart-btn" id="add-btn-3"
+            onclick="addToCart({id:3,name:'Приталенный тёмный блейзер',price:'32 000 ₽',priceNum:32000,img:'https://images.unsplash.com/photo-1594938298603-c8148c4b84b4?w=600&q=80'},this.dataset.size)">
+          </button>
+        </div>
+
+        <div class="product-card" data-category="Брюки">
+          <div class="product-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=600&q=80" alt="Брюки">
+            <div class="product-card__overlay">
+              <button class="btn btn-ghost" onclick="openModal({id:4,name:'Широкие кремовые брюки',category:'Брюки',price:'16 500 ₽',priceNum:16500,img:'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=600&q=80',desc:'Широкие брюки свободного кроя в нейтральном кремовом оттенке. Комфорт и стиль.'})">Подробнее</button>
+            </div>
+          </div>
+          <div class="product-card__name">Широкие кремовые брюки</div>
+          <div class="product-card__price">16 500 ₽</div>
+          <div class="product-card__sizes">
+            <button class="size-btn" onclick="selectCardSize(this,4,'XS')">XS</button>
+            <button class="size-btn" onclick="selectCardSize(this,4,'S')">S</button>
+            <button class="size-btn" onclick="selectCardSize(this,4,'M')">M</button>
+            <button class="size-btn" onclick="selectCardSize(this,4,'L')">L</button>
+            <button class="size-btn" onclick="selectCardSize(this,4,'XL')">XL</button>
+            <button class="size-btn" onclick="selectCardSize(this,4,'XXL')">XXL</button>
+          </div>
+          <button class="add-to-cart-btn" id="add-btn-4"
+            onclick="addToCart({id:4,name:'Широкие кремовые брюки',price:'16 500 ₽',priceNum:16500,img:'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=600&q=80'},this.dataset.size)">
+          </button>
+        </div>
+
+        <div class="product-card" data-category="Верхняя одежда">
+          <div class="product-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=600&q=80" alt="Тренч">
+            <div class="product-card__overlay">
+              <button class="btn btn-ghost" onclick="openModal({id:5,name:'Бордовый тренч',category:'Верхняя одежда',price:'45 000 ₽',priceNum:45000,img:'https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=600&q=80',desc:'Классический тренч в насыщенном бордовом цвете. Завершает любой образ с изяществом.'})">Подробнее</button>
+            </div>
+          </div>
+          <div class="product-card__name">Бордовый тренч</div>
+          <div class="product-card__price">45 000 ₽</div>
+          <div class="product-card__sizes">
+            <button class="size-btn" onclick="selectCardSize(this,5,'XS')">XS</button>
+            <button class="size-btn" onclick="selectCardSize(this,5,'S')">S</button>
+            <button class="size-btn" onclick="selectCardSize(this,5,'M')">M</button>
+            <button class="size-btn" onclick="selectCardSize(this,5,'L')">L</button>
+            <button class="size-btn" onclick="selectCardSize(this,5,'XL')">XL</button>
+            <button class="size-btn" onclick="selectCardSize(this,5,'XXL')">XXL</button>
+          </div>
+          <button class="add-to-cart-btn" id="add-btn-5"
+            onclick="addToCart({id:5,name:'Бордовый тренч',price:'45 000 ₽',priceNum:45000,img:'https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=600&q=80'},this.dataset.size)">
+          </button>
+        </div>
+
+        <div class="product-card" data-category="Топы">
+          <div class="product-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=600&q=80" alt="Блуза">
+            <div class="product-card__overlay">
+              <button class="btn btn-ghost" onclick="openModal({id:6,name:'Шёлковая блуза',category:'Топы',price:'14 000 ₽',priceNum:14000,img:'https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=600&q=80',desc:'Лёгкая шёлковая блуза с мягким блеском. Отлично сочетается с брюками и юбками.'})">Подробнее</button>
+            </div>
+          </div>
+          <div class="product-card__name">Шёлковая блуза</div>
+          <div class="product-card__price">14 000 ₽</div>
+          <div class="product-card__sizes">
+            <button class="size-btn" onclick="selectCardSize(this,6,'XS')">XS</button>
+            <button class="size-btn" onclick="selectCardSize(this,6,'S')">S</button>
+            <button class="size-btn" onclick="selectCardSize(this,6,'M')">M</button>
+            <button class="size-btn" onclick="selectCardSize(this,6,'L')">L</button>
+            <button class="size-btn" onclick="selectCardSize(this,6,'XL')">XL</button>
+            <button class="size-btn" onclick="selectCardSize(this,6,'XXL')">XXL</button>
+          </div>
+          <button class="add-to-cart-btn" id="add-btn-6"
+            onclick="addToCart({id:6,name:'Шёлковая блуза',price:'14 000 ₽',priceNum:14000,img:'https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=600&q=80'},this.dataset.size)">
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- ══════════════════════════════════════
+     СТРАНИЦА 3 — ГАЛЕРЕЯ
+══════════════════════════════════════ -->
+<main id="page-gallery" class="page">
+
+  <div class="gallery-header">
+    <h1>Лукбук</h1>
+    <p>Наш визуальный дневник. Избранные образы, фактуры и силуэты, определяющие эстетику Sorenny.</p>
+  </div>
+
+  
+
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="https://avatars.mds.yandex.net/get-mpic/14794092/2a0000019c5a2165a5251079a2f25a9a9f3a/orig?w=750&q=80" alt="Lookbook 1"><div class="gallery-item__overlay"></div></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700&q=80" alt="Lookbook 2"><div class="gallery-item__overlay"></div></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700&q=80" alt="Lookbook 3"><div class="gallery-item__overlay"></div></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=700&q=80" alt="Lookbook 4"><div class="gallery-item__overlay"></div></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700&q=80" alt="Lookbook 5"><div class="gallery-item__overlay"></div></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700&q=80" alt="Lookbook 6"><div class="gallery-item__overlay"></div></div>
+  </div>
+
+</main>
+
+<!-- ══════════════════════════════════════
+     СТРАНИЦА 4 — КОНТАКТЫ
+══════════════════════════════════════ -->
+<main id="page-contacts" class="page">
+
+  <h1 class="contacts-title">Контакты</h1>
+
+  <div class="contacts-layout">
+    <!-- Информация -->
+    <div>
+      <div style="margin-bottom:2.5rem">
+        <h2 class="contacts-section-title">Посетите бутик</h2>
+        <div class="contacts-info">
+          <p>Бутик Sorenny</p>
+          <p>Москва. ул красносельская д3.</p>
+          <p>Москва, Россия, 141412</p>
+          <p class="pt">+7 (495) 555-66-77</p>
+          <p>bytik@gmail.com</p>
+        </div>
+      </div>
+
+      <div style="margin-bottom:2.5rem">
+        <h2 class="contacts-section-title">Часы работы</h2>
+        <table class="hours-table">
+          <tr><td>Понедельник — Пятница</td><td>9:00 — 21:00</td></tr>
+          <tr><td>Суббота — Воскресенье</td><td>10:00 — 20:00</td></tr>
+        </table>
+      </div>
+
+      <div>
+        <h2 class="contacts-section-title">Мы в соцсетях</h2>
+        <div class="social-links">
+          <a class="social-link" href="https://t.me/Sorennyboutique" target="_blank">
+            <span class="social-icon social-icon--tg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            </span>
+            <div><div class="social-link__name">Telegram</div><div class="social-link__handle">@sorenny_boutique</div></div>
+          </a>
+          
+            
+            
+        
+        </div>
+      </div>
+    </div>
+
+    <!-- Форма -->
+    <div class="form-card">
+      <h2>Напишите нам</h2>
+      <div id="form-success" style="display:none;background:#f0f7ee;border:1px solid #6b1a2a;padding:1rem;margin-bottom:1rem;color:#6b1a2a;font-size:.9rem;">
+        Сообщение отправлено! Мы свяжемся с вами в ближайшее время.
+      </div>
+      <form id="contacts-form" onsubmit="submitContact(event)" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="c-name">Имя</label>
+          <input class="form-input" id="c-name" placeholder="Ваше имя" minlength="2">
+          <div class="form-error" id="c-name-err">Введите имя (минимум 2 символа)</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="c-email">Email</label>
+          <input class="form-input" id="c-email" type="email" placeholder="example@mail.ru">
+          <div class="form-error" id="c-email-err">Введите корректный email</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="c-message">Сообщение</label>
+          <textarea class="form-textarea" id="c-message" placeholder="Как мы можем вам помочь?"></textarea>
+          <div class="form-error" id="c-message-err">Введите сообщение (минимум 10 символов)</div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;padding:1rem">Отправить сообщение</button>
+      </form>
+    </div>
+  </div>
+
+</main>
+
+<!-- ══ МОДАЛЬНОЕ ОКНО ТОВАРА ══ -->
+<div class="modal-overlay" id="product-modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <img class="modal__img" id="modal-img" src="" alt="">
+    <div class="modal__body">
+      <div>
+        <div class="modal__top">
+          <span class="modal__category" id="modal-category"></span>
+          <button class="modal__close" onclick="closeModal()">✕</button>
+        </div>
+        <div class="modal__name" id="modal-name"></div>
+        <div class="modal__price" id="modal-price"></div>
+        <div class="modal__desc" id="modal-desc"></div>
+        <div class="modal__sizes-label">Выберите размер</div>
+        <div class="modal__sizes" id="modal-sizes"></div>
+      </div>
+      <button class="btn btn-primary" id="modal-add-btn" style="width:100%;padding:1rem">Добавить в корзину</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ КОРЗИНА ══ -->
+<div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-header">
+    <h2>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6b1a2a" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span id="cart-title">Корзина</span>
+    </h2>
+    <button class="cart-close" onclick="closeCart()">✕</button>
+  </div>
+  <div class="cart-body">
+    <div class="cart-step active" id="step-cart"></div>
+    <div class="cart-step" id="step-form"></div>
+    <div class="cart-step" id="step-success"></div>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-step-footer active" id="step-footer-cart"></div>
+    <div class="cart-step-footer" id="step-footer-form"></div>
+    <div class="cart-step-footer" id="step-footer-success"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
